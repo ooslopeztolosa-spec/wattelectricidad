@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-AR">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261125" />
+  <link rel="stylesheet" href="styles.css?v=20261206" />
 </head>
 <body>
   <header class="site-header">
@@ -17,8 +17,8 @@
       <span class="brand-seal"><img src="assets/watt-logo-real.png" alt="" /></span>
     </a>
     <nav class="main-nav" aria-label="Navegación principal">
-      <a href="#servicios">Servicios</a>
       <a href="#obras">Obras</a>
+      <a href="#servicios">Servicios</a>
       <a href="#forma">Cómo trabajamos</a>
       <a href="#principios">Sobre WATT</a>
     </nav>
@@ -28,24 +28,26 @@
   <main>
     <section class="hero portada-obra" id="inicio" aria-labelledby="titulo-portada">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-rule"></span> WATT SOLUCIONES ELÉCTRICAS · CABA</p>
-        <h1 id="titulo-portada">Consultorio Callao,<br /><em>por dentro.</em></h1>
-        <p class="hero-intro">El 18 de noviembre volvimos a Callao para colocar un extractor. Recorré el montaje, la iluminación de la recepción y el tablero con sus circuitos identificados.</p>
+        <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span> CABA Y GRAN BUENOS AIRES</p>
+        <h1 id="titulo-portada">Electricidad<br /><em>con criterio <br />técnico.</em></h1>
+        <p class="hero-intro">Proyectamos instalaciones, reparamos fallas y atendemos urgencias en viviendas y comercios. También integramos luces y equipos inteligentes con Alexa.</p>
         <div class="hero-actions">
-          <a class="button button-light" href="#contacto">Consultar a WATT</a>
-          <a class="quiet-link" href="#obras">Ver las obras</a>
+          <a class="consultar-watt" href="#contacto"><span>Consultar a WATT</span><span aria-hidden="true">Consultar a WATT&nbsp; →</span></a>
+          <a class="quiet-link" href="#obras">Ver trabajos <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="cobertura-portada"><strong>Servicios en CABA y GBA</strong>Instalaciones, pequeñas reparaciones, emergencias eléctricas y equipos smart home.</p>
       </div>
       <div class="visor-obra">
         <figure>
-          <img id="foto-callao" src="assets/callao-recepcion.jpg" alt="Recepción del Consultorio Callao con iluminación circular en el cielorraso" fetchpriority="high">
-          <figcaption id="epigrafe-callao" aria-live="polite">Recepción · La luz recorre el perímetro del cielorraso circular.</figcaption>
+          <img id="foto-callao" src="assets/callao-recepcion.jpg" alt="Luz perimetral en el cielorraso circular de la recepción del Consultorio Callao" fetchpriority="high" />
+          <figcaption>
+            <span class="obra-lugar">Consultorio Callao · CABA</span>
+            <span id="epigrafe-callao" aria-live="polite">Iluminación de la recepción</span>
+          </figcaption>
         </figure>
-        <div class="selector-vistas" role="group" aria-label="Fotos del Consultorio Callao" hidden>
-          <button type="button" data-vista="recepcion" aria-pressed="true">Recepción</button>
-          <button type="button" data-vista="tablero" aria-pressed="false">Tablero</button>
-          <button type="button" data-vista="extractor" aria-pressed="false">Extractor</button>
+        <div class="selector-vistas" role="group" aria-label="Vistas del Consultorio Callao" hidden>
+          <button type="button" data-vista="recepcion" aria-pressed="true"><img src="assets/callao-recepcion.jpg" alt="" />Recepción</button>
+          <button type="button" data-vista="tablero" aria-pressed="false"><img src="assets/callao-tablero.jpg" alt="" />Tablero</button>
+          <button type="button" data-vista="extractor" aria-pressed="false"><img src="assets/callao-extractor-montaje.jpg" alt="" />Extractor</button>
         </div>
       </div>
     </section>
@@ -54,6 +56,29 @@
       <div><span class="proof-logo"><img src="assets/watt-logo-real.png" alt="WATT Soluciones Eléctricas" /></span><p><strong>Equipo técnico</strong><small>Técnico electromecánico y electricistas</small></p></div>
       <div><span class="proof-mark proof-mark-line" aria-hidden="true"></span><p><strong>Alcance conversado</strong><small>Qué se hace, cómo y hasta dónde</small></p></div>
       <div><span class="proof-mark proof-mark-node" aria-hidden="true"><i></i></span><p><strong>Seguimiento claro</strong><small>Avances e informes durante el trabajo</small></p></div>
+    </section>
+
+    <section class="work-section" id="obras">
+      <div class="work-header"><div><p class="eyebrow"><span class="eyebrow-rule"></span> CARPETAS DE OBRA</p><h2>Nuestro trabajo,<br /><em>en detalle.</em></h2></div><p>Cada carpeta reúne fotos del trabajo en el lugar. Podés recorrer una instalación completa o ver cómo resolvimos una colocación puntual.</p></div>
+      <div class="portfolio-tools"><div class="portfolio-filters" role="group" aria-label="Filtrar trabajos"><button class="portfolio-filter is-active" aria-pressed="true" data-filter="all">Todos</button><button class="portfolio-filter" aria-pressed="false" data-filter="obra">Obras integrales</button><button class="portfolio-filter" aria-pressed="false" data-filter="servicio">Servicios puntuales</button></div><a class="instagram-portfolio" href="https://www.instagram.com/watt_electricidad/" target="_blank" rel="noreferrer">Más de WATT en Instagram</a></div>
+      <div class="project-grid">
+        <button class="project-card project-featured folder-card" data-kind="obra" data-project="callao">
+          <span class="project-photo"><img src="assets/callao-consultorio.jpg" alt="Consultorio odontológico terminado en Callao" loading="lazy" /><span class="project-photo-wash"></span><span class="project-open">Abrir carpeta <b aria-hidden="true">↗</b></span><span class="project-type">ESPACIO DE SALUD · CABA</span></span>
+          <span class="project-info"><span><span class="project-location">OBRA COMERCIAL</span><span class="project-name">Consultorio Callao</span></span><span class="project-summary">Iluminación, alimentación y tableros para el uso diario del consultorio.</span></span>
+        </button>
+        <button class="project-card project-trafwe folder-card" data-kind="obra" data-project="trafwe">
+          <span class="project-photo"><img src="assets/trafwe-local.jpg" alt="Fachada del Balneario Trafwe en Necochea" loading="lazy" /><span class="project-photo-wash"></span><span class="project-open">Abrir carpeta <b aria-hidden="true">↗</b></span><span class="project-type">NECOCHEA · COMERCIAL</span></span>
+          <span class="project-info"><span><span class="project-location">ESPACIO COMERCIAL</span><span class="project-name">Balneario Trafwe</span></span><span class="project-summary">Instalación eléctrica en un entorno costero.</span></span>
+        </button>
+        <button class="project-card project-residential folder-card" data-kind="servicio" data-project="extractor">
+          <span class="project-photo foto-extractor"><img src="assets/callao-extractor-montaje.jpg" alt="Montaje del extractor en la pared del consultorio" loading="lazy" /><span class="project-photo-wash"></span><span class="project-open">Ver montaje <b aria-hidden="true">↗</b></span><span class="project-type">CALLAO · CABA</span></span>
+          <span class="project-info"><span><span class="project-location">SERVICIO PUNTUAL</span><span class="project-name">Colocación de extractor</span></span><span class="project-summary">La abertura en la pared y el montaje del equipo, en la misma visita.</span></span>
+        </button>
+        <button class="project-card project-reels folder-card" data-kind="videos" data-project="videos">
+          <span class="reels-visual"><span class="reel-collage" aria-hidden="true"><img src="assets/instagram-reel-reparacion.jpg" alt="" /><img src="assets/instagram-reel-fin-obra.jpg" alt="" /><img src="assets/instagram-reel-trafwe.jpg" alt="" /><img src="assets/instagram-reel-callao.jpg" alt="" /></span><span class="reels-count">4 REELS</span><span class="project-open">Ver videos <b aria-hidden="true">↗</b></span></span>
+          <span class="project-info"><span><span class="project-location">PROCESOS REALES</span><span class="project-name">WATT desde adentro</span></span><span class="project-summary">Cuatro videos de los trabajos, alojados en Instagram.</span></span>
+        </button>
+      </div>
     </section>
 
     <section class="services-section" id="servicios">
@@ -78,30 +103,6 @@
         </div>
         <a class="underlined-link" id="smart-home-contact" href="#chat">Consultar por smart home</a>
       </article>
-    </section>
-
-    <section class="work-section" id="obras">
-      <div class="work-header"><div><p class="eyebrow"><span class="eyebrow-rule"></span> ARCHIVO DE WATT</p><h2>De Callao<br /><em>a Necochea.</em></h2></div><p>Abrí una carpeta para ver las fotos del consultorio, la readecuación del Balneario Trafwe o el montaje de un extractor paso a paso.</p></div>
-      <div class="portfolio-tools"><div class="portfolio-filters" role="group" aria-label="Filtrar trabajos"><button class="portfolio-filter is-active" data-filter="all">Todos los trabajos</button><button class="portfolio-filter" data-filter="obra">Obras integrales</button><button class="portfolio-filter" data-filter="servicio">Servicios puntuales</button></div><a class="instagram-portfolio" href="https://www.instagram.com/watt_electricidad/" target="_blank" rel="noreferrer">Más de WATT en Instagram</a></div>
-      <div class="project-grid">
-        <button class="project-card project-featured folder-card" data-kind="obra" data-project="callao">
-          <span class="project-photo"><img src="assets/callao-consultorio.jpg" alt="Consultorio odontológico terminado en Callao" loading="lazy" /><span class="project-photo-wash"></span><span class="project-open">Ver carpeta <b aria-hidden="true">+</b></span><span class="project-type">ESPACIO DE SALUD · CABA</span></span>
-          <span class="project-info"><span><span class="project-location">OBRA COMERCIAL</span><span class="project-name">Consultorio Callao</span></span><span class="project-summary">Iluminación, alimentación y tableros para el uso diario del consultorio.</span></span>
-        </button>
-        <button class="project-card project-trafwe folder-card" data-kind="obra" data-project="trafwe">
-          <span class="project-photo"><img src="assets/trafwe-local.jpg" alt="Fachada del Balneario Trafwe en Necochea" loading="lazy" /><span class="project-photo-wash"></span><span class="project-open">Ver carpeta <b aria-hidden="true">+</b></span><span class="project-type">NECOCHEA · COMERCIAL</span></span>
-          <span class="project-info"><span><span class="project-location">ESPACIO COMERCIAL</span><span class="project-name">Balneario Trafwe</span></span><span class="project-summary">Instalación eléctrica en un entorno costero.</span></span>
-        </button>
-        <button class="project-card project-residential folder-card" data-kind="servicio" data-project="extractor">
-          <span class="project-photo foto-extractor"><img src="assets/callao-extractor-montaje.jpg" alt="Montaje del extractor en la pared del consultorio" loading="lazy" /><span class="project-photo-wash"></span><span class="project-open">Ver montaje <b aria-hidden="true">+</b></span><span class="project-type">CALLAO · CABA</span></span>
-          <span class="project-info"><span><span class="project-location">SERVICIO PUNTUAL</span><span class="project-name">Colocación de extractor</span></span><span class="project-summary">La abertura en la pared y el montaje del equipo, en la misma visita.</span></span>
-        </button>
-        <button class="project-card project-reels folder-card" data-kind="obra" data-project="videos">
-          <span class="reels-visual"><span class="reel-collage" aria-hidden="true"><img src="assets/instagram-reel-reparacion.jpg" alt="" /><img src="assets/instagram-reel-fin-obra.jpg" alt="" /><img src="assets/instagram-reel-trafwe.jpg" alt="" /><img src="assets/instagram-reel-callao.jpg" alt="" /></span><span class="reels-count">4 REELS</span><span class="reels-brand"><img src="assets/watt-logo-real.png" alt="" />WATT EN OBRA</span></span>
-          <span class="project-info"><span><span class="project-location">PROCESOS REALES</span><span class="project-name">WATT desde adentro</span></span><span class="project-summary">Cuatro videos de los trabajos, alojados en Instagram.</span></span>
-        </button>
-      </div>
-      <div class="work-footer"><span>FOTOS Y VIDEOS DE TRABAJOS REALES</span><span>WATT S.A. · INSTALACIONES ELÉCTRICAS</span></div>
     </section>
 
     <section class="method-section" id="forma">
@@ -146,6 +147,6 @@
 
   <footer class="site-footer"><a class="footer-brand" href="#inicio" aria-label="WATT, inicio"><img src="assets/watt-logo-real.png" alt="WATT Soluciones Eléctricas" /></a><p>Instalaciones eléctricas<br />para viviendas y comercios.</p><span class="footer-legal">© 2026 WATT S.A.</span></footer>
   <a class="floating-whatsapp" href="#contacto" aria-label="Ir a contacto"><span class="floating-seal"><img src="assets/watt-logo-real.png" alt="" /></span><span>Hablemos</span></a>
-  <script src="script.js?v=20261125"></script>
+  <script src="script.js?v=20261206"></script>
 </body>
 </html>

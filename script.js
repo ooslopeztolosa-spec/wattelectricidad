@@ -109,6 +109,21 @@ document.querySelector("#smart-home-contact").addEventListener("click", () => {
 });
 resetChat();
 
+// El acceso flotante aparece entre los dos puntos de contacto de la página.
+if ("IntersectionObserver" in window) {
+  const visibles = new Set();
+  const acceso = document.querySelector(".floating-whatsapp");
+  const observarContacto = new IntersectionObserver((entradas) => {
+    for (const entrada of entradas) {
+      if (entrada.isIntersecting) visibles.add(entrada.target);
+      else visibles.delete(entrada.target);
+    }
+    acceso.hidden = visibles.size > 0;
+  });
+  observarContacto.observe(document.querySelector(".portada-obra"));
+  observarContacto.observe(document.querySelector("#contacto"));
+}
+
 const fotoCallao = document.querySelector("#foto-callao");
 const epigrafeCallao = document.querySelector("#epigrafe-callao");
 const selectorVistas = document.querySelector(".selector-vistas");
@@ -119,11 +134,11 @@ const vistasCallao = {
   },
   tablero: {
     src: "assets/callao-tablero.jpg", alt: "Detalle del tablero eléctrico del consultorio",
-    caption: "Tablero · La identificación permite ubicar cada circuito."
+    caption: "Identificación de los circuitos"
   },
   extractor: {
     src: "assets/callao-extractor-montaje.jpg", alt: "Extractor en montaje sobre la pared",
-    caption: "Extractor · Montaje en la pared durante la visita del 18 de noviembre."
+    caption: "Montaje del extractor en pared"
   }
 };
 selectorVistas.hidden = false;
@@ -229,7 +244,10 @@ dialog.querySelector(".dialog-contact a").addEventListener("click", () => dialog
 
 document.querySelectorAll(".portfolio-filter").forEach((filter) => {
   filter.addEventListener("click", () => {
-    document.querySelectorAll(".portfolio-filter").forEach((button) => button.classList.toggle("is-active", button === filter));
+    document.querySelectorAll(".portfolio-filter").forEach((button) => {
+      button.classList.toggle("is-active", button === filter);
+      button.setAttribute("aria-pressed", String(button === filter));
+    });
     document.querySelectorAll(".folder-card").forEach((card) => {
       card.hidden = filter.dataset.filter !== "all" && card.dataset.kind !== filter.dataset.filter;
     });
